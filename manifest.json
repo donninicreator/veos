@@ -1,10 +1,9 @@
-
 {
   "name": "Contatore Veo",
   "short_name": "VeoCounter",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#e0f7fa",
+  "background_color": "#ffffff",
   "theme_color": "#00bfa5",
   "icons": [
     {
